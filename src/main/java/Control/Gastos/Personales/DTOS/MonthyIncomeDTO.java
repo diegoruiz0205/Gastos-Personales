@@ -13,9 +13,9 @@ import java.time.LocalDate;
 @AllArgsConstructor
 @Builder
 public class MonthyIncomeDTO {
-    private Integer id;
+    private int id;
     private BigDecimal amount;
     private String description;
     private LocalDate date;
-    private Integer userId;
+    private int userId;
 }
